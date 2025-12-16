@@ -1,9 +1,6 @@
 # Mobile Development & Architecture - Lab 2
 
-This repository documents the technical implementations for Lab 2 of the IoT & Mobile module. The project focuses on evaluating diverse state management paradigms—specifically Provider and BLoC—and the integration of asynchronous REST APIs within the Flutter ecosystem.
-
 **Author:** Djida Issam  
-**Academic Level:** Master 2 (M2)
 
 ## Project Structure
 
